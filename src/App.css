@@ -1,0 +1,300 @@
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #1b1b30 0%, #0f0f1a 60%);
+}
+
+/* ---------- LOGIN PAGE ---------- */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 48px 36px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.login-heading {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #7c5cff, #38d6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 12px;
+}
+
+.login-subheading {
+  color: #b5b5c9;
+  font-size: 0.98rem;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.connect-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c5cff, #5b3df0);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 8px 24px rgba(124, 92, 255, 0.35);
+}
+
+.connect-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(124, 92, 255, 0.45);
+}
+
+.connect-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  margin-top: 16px;
+  color: #ff6b6b;
+  font-size: 0.88rem;
+}
+
+/* ---------- MODAL ---------- */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 50;
+}
+
+.modal {
+  width: 100%;
+  max-width: 400px;
+  background: #191927;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.modal-close {
+  background: transparent;
+  color: #b5b5c9;
+  font-size: 1.1rem;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.modal-close:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.wallet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wallet-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: #f0f0f5;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.wallet-option:hover:not(:disabled) {
+  background: rgba(124, 92, 255, 0.12);
+  border-color: rgba(124, 92, 255, 0.4);
+}
+
+.wallet-option:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.wallet-icon {
+  font-size: 1.4rem;
+}
+
+.wallet-name {
+  flex: 1;
+  text-align: left;
+  font-weight: 600;
+}
+
+.wallet-status {
+  font-size: 0.78rem;
+  color: #8f8fa8;
+}
+
+/* ---------- POLL PAGE ---------- */
+
+.poll-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 20px;
+}
+
+.poll-topbar {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.poll-wallet-chip {
+  background: rgba(124, 92, 255, 0.15);
+  border: 1px solid rgba(124, 92, 255, 0.3);
+  color: #c8bfff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.poll-progress {
+  color: #8f8fa8;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.poll-card {
+  width: 100%;
+  max-width: 560px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.poll-question {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.poll-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.poll-option {
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f0f0f5;
+  text-align: left;
+  font-size: 0.96rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.poll-option:hover:not(:disabled) {
+  background: rgba(124, 92, 255, 0.12);
+  border-color: rgba(124, 92, 255, 0.4);
+}
+
+.poll-option.correct {
+  background: rgba(56, 214, 130, 0.15);
+  border-color: rgba(56, 214, 130, 0.5);
+}
+
+.poll-option.incorrect {
+  background: rgba(255, 107, 107, 0.15);
+  border-color: rgba(255, 107, 107, 0.5);
+}
+
+.poll-option:disabled {
+  cursor: not-allowed;
+}
+
+.poll-next-btn {
+  margin-top: 24px;
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c5cff, #5b3df0);
+  color: #fff;
+  font-weight: 600;
+}
+
+.poll-score-tracker {
+  margin-top: 20px;
+  color: #8f8fa8;
+  font-size: 0.85rem;
+}
+
+.result-card {
+  text-align: center;
+}
+
+.result-score {
+  color: #d5d5e5;
+  font-size: 1.05rem;
+  margin-bottom: 28px;
+}
+
+.result-success {
+  margin-top: 16px;
+  color: #38d682;
+  font-size: 0.88rem;
+}
+
+.poll-restart-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #b5b5c9;
+  font-weight: 600;
+}
+
+.poll-restart-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
