@@ -12,6 +12,13 @@ live-poll-dapp/
 ├── package.json
 ├── vite.config.js
 ├── .env.example
+├── contracts/
+│   ├── Cargo.toml               # Rust workspace root for the Soroban contract
+│   └── hello_world/
+│       ├── Cargo.toml
+│       ├── DEPLOY.md            # step-by-step contract build/deploy instructions
+│       └── src/
+│           └── lib.rs           # Soroban smart contract (on-chain poll scores)
 ├── api/
 │   └── distribute-reward.js   # serverless function — verifies score, sends POLL tokens
 ├── scripts/
@@ -31,13 +38,13 @@ live-poll-dapp/
 
 ## 💻Live Demo
 
-https://github.com/user-attachments/assets/abad1a97-1131-4b77-b516-300c3e51b8be
+https://github.com/user-attachments/assets/7dbbcc59-773d-4764-9dbd-7b7462b24064
 
 ---
 
 ## 📸Screenshot: Wallet Options
 
-<img width="250" height="250" alt="WalletPage" src="https://github.com/user-attachments/assets/c2e53350-40e7-4ade-8c96-96bb791c8f68" />
+<img width="250" height="250" alt="WalletPage" src="https://github.com/user-attachments/assets/27f13daa-419d-4b96-a58b-9a8600c7ef65" />
 
 ---
 
@@ -52,7 +59,7 @@ https://github.com/user-attachments/assets/abad1a97-1131-4b77-b516-300c3e51b8be
 
 ---
 
-## Deployed Token (Reward Asset)
+## 🪙Deployed Token (Reward Asset)
 
 This project uses a **classic Stellar asset** (not a Soroban smart contract) for reward distribution. The equivalent of a "deployed contract address" here is the **token issuer account**.
 
@@ -94,7 +101,7 @@ each participant's poll score on-chain, keyed by their Stellar wallet address.
 | Deployed Contract ID | `PASTE_YOUR_CONTRACT_ID_HERE` |
 
  
-**Contract functions:**
+**📃Contract functions:**
 - `record_score(user: Address, score: u32)` — stores a participant's score, requires the participant's own wallet authorization
 - `get_score(user: Address) -> u32` — reads back a participant's most recent score
 - `total_participants() -> u32` — total unique participants who have submitted a score
@@ -102,7 +109,7 @@ See `CONTRACT_DEPLOY_GUIDE.md` for full build/test/deploy instructions.
  
 ---
  
-## Transaction Hash (Contract Call)
+## #️⃣🔗Transaction Hash (Contract Call)
  
 Example of a `record_score` call submitted to the deployed contract:
  
